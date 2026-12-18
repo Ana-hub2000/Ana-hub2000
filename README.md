@@ -36,14 +36,6 @@ Gosto de desenvolvimento de software, principalmente backend com Java, e tenho i
 
 ![Rust](https://img.shields.io/badge/Rust-8e5bf5?style=for-the-badge&logo=rust&logoColor=white)
 
-## Projetos em destaque
-
-| Projeto | Sobre | Tecnologias |
-| --- | --- | --- |
-| [**ReFood**](LINK_REFOOD) | Plataforma full-stack voltada ao combate ao desperdício de alimentos. | Full-stack |
-| [**Ajuda Aí**](LINK_AJUDA_AI) | Plataforma de perguntas e respostas feita para rodar no terminal. | Java |
-| [**SGClinicas**](LINK_SGCLINICAS) | Protótipo de sistema de gestão para clínica veterinária. | Protótipo web |
-| [**Homenagem EJC**](LINK_HOMENAGEM_EJC) | Página de homenagem desenvolvida como projeto pessoal. | React, Vite |
 
 ## Estudando agora
 
