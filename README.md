@@ -55,10 +55,10 @@ Gosto de desenvolvimento de software, principalmente backend com Java, e tenho i
 
 <div align="center">
 
-![stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true)
+![stats](https://github-readme-stats.vercel.app/api?username=Ana-hub2000&show_icons=true&theme=tokyonight&hide_border=true)
 ![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true)
 
-![streak](https://streak-stats.demolab.com?user=SEU_USUARIO&theme=tokyonight&hide_border=true)
+![streak](https://streak-stats.demolab.com?user=SAna-hub2000&theme=tokyonight&hide_border=true)
 
 </div>
 
