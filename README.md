@@ -53,7 +53,7 @@ Gosto de desenvolvimento de software, principalmente backend com Java, e tenho i
 
 ![streak](https://streak-stats.demolab.com?user=Ana-hub2000&hide_border=true&background=1a1b27&ring=ec4899&fire=f472b6&currStreakNum=fbcfe8&sideNums=fbcfe8&currStreakLabel=f472b6&sideLabels=f9a8d4&dates=f9a8d4)
 
-![atividade](https://github-readme-activity-graph.vercel.app/graph?username=Ana-hub2000&bg_color=1a1b27&color=f472b6&line=ec4899&point=ffffff&area=true&area_color=ec4899&hide_border=true)
+![contribuicoes](https://ghchart.rshah.org/ec4899/Ana-hub2000)
 
 </div>
 
@@ -62,7 +62,7 @@ Gosto de desenvolvimento de software, principalmente backend com Java, e tenho i
 <div align="center">
 
 [![Instagram](https://img.shields.io/badge/Instagram-ana__almeida.dev-ec4899?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ana_almeida.dev/)
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ana%20Fl%C3%A1via-be185d?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ana-fl%C3%A1via-menezes-de-almeida-666666304/)
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=0:ff9ac1,50:ec4899,100:be185d&height=110&section=footer)
 
 </div>
