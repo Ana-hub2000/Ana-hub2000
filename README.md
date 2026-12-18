@@ -4,7 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=F472B6&center=true&vCenter=true&width=520&lines=Desenvolvimento+de+software;Backend+com+Java;Estruturas+de+Dados+e+Algoritmos;Banco+de+Dados+e+Engenharia+de+Software)](https://git.io/typing-svg)
 
-![views](https://komarev.com/ghpvc/?username=SEU_USUARIO&label=visitas&color=ec4899&style=flat-square)
+![views](https://komarev.com/ghpvc/?username=Ana-hub2000&label=visitas&color=ec4899&style=flat-square)
 
 </div>
 
