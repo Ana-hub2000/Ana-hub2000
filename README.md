@@ -38,14 +38,12 @@ Gosto de desenvolvimento de software, principalmente backend com Java, e tenho i
 
 ![Rust](https://img.shields.io/badge/Rust-831843?style=for-the-badge&logo=rust&logoColor=white)
 
-
 ## ✿ Estudando agora
 
 - **Rust:** estou aprendendo a linguagem e já fiz um seminário em grupo comparando Rust e C em segurança e desempenho.
 - **Git e GitHub:** praticando versionamento e organização de repositórios.
 - **Banco de dados e engenharia de software:** aprofundando o que vejo na graduação.
 
-<details>
 ## ✿ Estatísticas do GitHub
 
 <div align="center">
@@ -59,27 +57,11 @@ Gosto de desenvolvimento de software, principalmente backend com Java, e tenho i
 
 </div>
 
-<br>
-
-<div align="center">
-
-![stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true&bg_color=1a1b27&title_color=f472b6&icon_color=ec4899&text_color=fbcfe8)
-![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&bg_color=1a1b27&title_color=f472b6&text_color=fbcfe8)
-
-![streak](https://streak-stats.demolab.com?user=SEU_USUARIO&hide_border=true&background=1a1b27&ring=ec4899&fire=f472b6&currStreakNum=fbcfe8&sideNums=fbcfe8&currStreakLabel=f472b6&sideLabels=f9a8d4&dates=f9a8d4)
-
-![atividade](https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&bg_color=1a1b27&color=f472b6&line=ec4899&point=ffffff&area=true&area_color=ec4899&hide_border=true)
-
-</div>
-
-</details>
-
 ## ✿ Contato
 
 <div align="center">
 
 [![Instagram](https://img.shields.io/badge/Instagram-ana__almeida.dev-ec4899?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ana_almeida.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ana%20Fl%C3%A1via-be185d?style=for-the-badge&logo=linkedin&logoColor=white)](LINK_LINKEDIN)
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=0:ff9ac1,50:ec4899,100:be185d&height=110&section=footer)
 
