@@ -46,7 +46,18 @@ Gosto de desenvolvimento de software, principalmente backend com Java, e tenho i
 - **Banco de dados e engenharia de software:** aprofundando o que vejo na graduação.
 
 <details>
-<summary><b>✿ Estatísticas do GitHub</b></summary>
+## ✿ Estatísticas do GitHub
+
+<div align="center">
+
+![stats](https://github-readme-stats.vercel.app/api?username=Ana-hub2000&show_icons=true&hide_border=true&bg_color=1a1b27&title_color=f472b6&icon_color=ec4899&text_color=fbcfe8)
+![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Ana-hub2000&layout=compact&hide_border=true&bg_color=1a1b27&title_color=f472b6&text_color=fbcfe8)
+
+![streak](https://streak-stats.demolab.com?user=Ana-hub2000&hide_border=true&background=1a1b27&ring=ec4899&fire=f472b6&currStreakNum=fbcfe8&sideNums=fbcfe8&currStreakLabel=f472b6&sideLabels=f9a8d4&dates=f9a8d4)
+
+![atividade](https://github-readme-activity-graph.vercel.app/graph?username=Ana-hub2000&bg_color=1a1b27&color=f472b6&line=ec4899&point=ffffff&area=true&area_color=ec4899&hide_border=true)
+
+</div>
 
 <br>
 
